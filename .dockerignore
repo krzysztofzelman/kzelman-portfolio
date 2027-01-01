@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.gitignore
+.github
+.vscode
+.env
+.env.*
+*.tsbuildinfo
+*.md
+Dockerfile
+docker-compose*.yml
+.dockerignore
